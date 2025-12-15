@@ -1,0 +1,346 @@
+/* ===== RESET GENERAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background-color: #f5f5f5;
+    color: #1f1f1f;
+    
+}
+/* ===== COLORES DE TEXTO ===== */
+
+h1, h2, h3 {
+    color: #0a4ddb;
+}
+
+p {
+    color: #444444;
+}
+
+section {
+    color: #333333;
+}
+
+
+/* ===== HEADER ===== */
+header {
+    background-color: #1f1f1f;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px; /* ajuste 2 */
+}
+
+.logo {
+    width: 90px; /* ajuste 1 */
+    margin-bottom: 10px;
+}
+
+/* ===== NAV ===== */
+nav {
+    background-color: #2c2c2c;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: #f5f5f5;
+    padding: 15px 20px;
+    text-decoration: none;
+    transition: background-color 0.3s; /* ajuste 3 */
+}
+
+nav a:hover {
+    background-color: #0a4ddb;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    background-image: url("../img/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* ===== SECCIONES ===== */
+section {
+    background-color: #ffffff;
+    margin: 25px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+/* ===== SERVICIOS ===== */
+.servicios {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 220px;
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+/* ===== FORMULARIO ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea, button {
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button {
+    background-color: #0a4ddb;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #083a9b;
+}
+.Nosotros {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 220px;
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #1f1f1f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ===== RESPONSIVE CELULAR ===== */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid #444;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .servicios {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .logo {
+        width: 70px;
+    }
+}
+
+/* ===== RESPONSIVE TABLET ===== */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .card {
+        width: 45%;
+    }
+}
+/* ===== MENU DESPLEGABLE ===== */
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: #2c2c2c;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu a {
+    display: block;
+    padding: 15px 20px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover {
+    background-color: #0a4ddb;
+}
+
+/* ===== SUBMENU ===== */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #2c2c2c;
+    min-width: 200px;
+    z-index: 1000;
+}
+
+.submenu li a {
+    padding: 12px 15px;
+}
+
+/* MOSTRAR SUBMENU */
+.dropdown:hover .submenu {
+    display: block;
+}
+
+/* ===== RESPONSIVE CELULAR ===== */
+@media (max-width: 768px) {
+
+    .menu {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .submenu {
+        position: static;
+        display: none;
+    }
+
+    .dropdown:hover .submenu {
+        display: block;
+    }
+}
+/* ===== SECCIONES TIPO PAGINA ===== */
+
+/* Ocultar todas */
+.seccion {
+    display: none;
+}
+
+/* Mostrar la seleccionada */
+.seccion:target {
+    display: block;
+}
+
+/* Mostrar inicio al cargar */
+#inicio {
+    display: block;
+}
+
+/* Estilo general para la sección "Nosotros" */
+#Nosotros {
+    padding: 60px 20px;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+#Nosotros h2 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.nosotros-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.nosotros-texto {
+    flex: 1;
+    max-width: 600px;
+    text-align: left;
+    padding: 10px;
+}
+
+.nosotros-texto p {
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.nosotros-imagen img {
+    max-width: 500%;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    height: auto;
+    max-height: 400px;
+}
+/* Contenedor centrado */
+.Clientes-container {
+    display: flex;
+    justify-content: center; /* centra horizontalmente */
+    align-items: center;     /* centra verticalmente si hay altura */
+    gap: 40px;               /* espacio entre las imágenes */
+    flex-wrap: wrap;          /* que se acomode en móviles */
+}
+
+/* Cada card */
+.Clientes-container .card {
+    width: 200px; /* ancho fijo para uniformidad */
+    text-align: center;
+}
+
+.Clientes-container img {
+    width: 100%;     /* ocupa todo el ancho del card */
+    height: auto;    /* mantiene proporción */
+    border-radius: 8px;
+}
+
+/* Responsividad */
+@media screen and (max-width: 768px) {
+    .nosotros-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
